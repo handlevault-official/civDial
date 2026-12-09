@@ -1,6 +1,6 @@
 # HandleVault · `civDial`
 
-![HandleVault civDial Hero Banner](assets/civdial.svg)
+<img src="./assets/civdial.svg" alt="HandleVault civDial Hero Banner" width="100%" />
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-b45309?style=for-the-badge&logo=github)](https://handlevault-official.github.io/civDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1d4ed8?style=for-the-badge)](LICENSE)
