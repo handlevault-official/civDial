@@ -2,11 +2,11 @@
 
 ![HandleVault civDial Hero Banner](assets/civdial.svg)
 
-[![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-4338ca?style=for-the-badge&logo=github)](https://handlevault-official.github.io/civDial/)
+[![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-b45309?style=for-the-badge&logo=github)](https://handlevault-official.github.io/civDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1d4ed8?style=for-the-badge)](LICENSE)
 [![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-b45309?style=for-the-badge&logo=ko-fi)](https://ko-fi.com/handlevaultofficial)
 
-> Double-wheel pacing and workflow dial for **Civic, Public Services & Community Operations** — plan and pace public filings, community consultations, permitting/compliance windows, and program reviews from a single local-first interface.
+> Double-wheel pacing and workflow dial for **Civil & Construction Engineering** — plan and pace site & material prep, phase builds, safety & quality inspections, and project turnover/handover from a single local-first interface.
 
 ## 🌐 Open Live View
 
@@ -34,21 +34,21 @@
 
 ## How the Double-Wheel Dial Works
 
-1. **Outer Stage Dial** — Drag the outer wheel (or use arrow keys, `-1 Day` / `+1 Day` buttons, or the date input) to shift your target anchor date (`15°` per day).
-2. **Inner Checkpoint & Buffer Ring** — Displays live calculated checkpoint dates around the dial and lets you drag the inner ring to flex your review, clearance, or buffer window (`-7d` to `+14d`).
-3. **Center Tap Hub** — Shows the active mode, anchor date, and readout; tap the hub to step forward `+1` day.
-4. **Copyable Brief** — Formats dated checkpoints into a ready-to-paste summary for notes, updates, or reports.
+1. **Outer Stage Dial** — Drag the outer wheel (or use arrow keys, `-1 Day` / `+1 Day` buttons, or the date input) to shift your target milestone date (`15°` per day).
+2. **Inner Checkpoint & Buffer Ring** — Displays live calculated checkpoint dates around the dial and lets you drag the inner ring to flex your **Weather, Cure & Inspection Buffer** (`-7d` to `+14d`).
+3. **Center Tap Hub** — Shows the active engineering mode, anchor date, and readout; tap the hub to step forward `+1` day.
+4. **Copyable Site & Engineering Brief** — Formats dated checkpoints into a ready-to-paste summary for site logs, contractor updates, RFI threads, or field reports.
 
 ---
 
 ## Workflow Modes & Checkpoint Profiles
 
-| Mode | Sub-Profiles | Default Anchor | Computed Checkpoints |
-| :--- | :--- | :--- | :--- |
-| **01 Filings & Permits** | `Standard Filing` · `Multi-Step Review` | Today `+7d` | Intake & Checklist · Draft & Review · Submission & Log · Target Milestone |
-| **02 Public & Outreach** | `Town Hall` · `Notice Window` | Today `+10d` | Notice & Prep · Outreach & Sessions · Feedback Window · Summary & Next Step |
-| **03 Compliance & Check** | `Routine Audit` · `Document Sync` | Today `+5d` | Record Pull · Verification Pass · Buffer Close · Sign-Off & Archive |
-| **04 Program Review** | `Cycle Wrap` · `Quarterly Sync` | Today `+7d` | Data & Outcomes · Findings & Notes · Action Plan · Review Complete |
+| Mode | Pacing Focus | Computed Checkpoints |
+| :--- | :--- | :--- |
+| **01 Site & Material Prep** | Site mobilization, layout & material staging | Site Clearing & Survey · Material & Rebar Staging · Submittal & Permit Check · Mobilization Ready |
+| **02 Phase Build** | Structural, civil & MEP execution windows | Formwork & Layout · Pour / Phase Execution · Cure & Mid-Phase Check · Phase Milestone Target |
+| **03 Safety & Quality Inspection** | QA/QC testing, safety audits & punchlist prep | Safety & Toolbox Audit · Material / Field Testing · QA/QC Buffer Close · Inspection Sign-Off |
+| **04 Turnover & Handover** | Punchlist closeout, as-builts & client handover | Punchlist & Walkdown · As-Built & O&M Docs · Final Clearance · Turnover & Handover |
 
 ---
 
@@ -56,7 +56,7 @@
 
 - **Zero-Backend, Local-First:** All state, dial positions, buffer offsets, and preferences stay local in your browser (`localStorage`).
 - **Self-Contained Static App:** `index.html` runs directly in modern browsers or over GitHub Pages with no Node.js or build step required.
-- **PWA Ready:** Includes `manifest.json` and app icons (`152x152`, `192x192`, `512x512`) for home-screen installation where supported.
+- **PWA Ready:** Includes `manifest.json` and app icons (`152x152`, `192x192`, `512x512`) for home-screen installation on field devices.
 
 ---
 
@@ -73,6 +73,22 @@ git clone [https://github.com/handlevault-official/civDial.git](https://github.c
 cd civDial
 
 Project Structure
+civDial/
+├── .github/
+│   ├── FUNDING.yml                  # Ko-fi funding configuration (handlevaultofficial)
+│   └── workflows/
+│       └── static.yml               # GitHub Actions Static HTML deployment workflow
+├── assets/
+│   └── civdial.svg                  # Hero banner graphic
+├── .nojekyll                        # Serves static files on GitHub Pages without Jekyll
+├── icon-152.png                     # PWA icon (152x152)
+├── icon-192.png                     # PWA icon (192x192)
+├── icon-512.png                     # PWA icon (512x512)
+├── index.html                       # Self-contained civDial application
+├── LICENSE                          # MIT License
+├── manifest.json                    # Web App Manifest configuration
+└── README.md                        # Project documentation
+
 Troubleshooting
 GitHub Pages shows 404: Confirm Settings → Pages → Build and deployment → Source is set to GitHub Actions and that the Deploy static content to Pages workflow succeeded on the main branch.
 Icon or manifest not showing: Hard-refresh (Ctrl+F5 or Cmd+Shift+R) and check Application → Manifest in browser DevTools to confirm icon-152.png, icon-192.png, icon-512.png, and manifest.json return 200 OK.
