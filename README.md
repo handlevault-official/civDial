@@ -1,6 +1,6 @@
 # HandleVault · `civDial`
 
-![HandleVault civDial Hero Banner](https://raw.githubusercontent.com/handlevault-official/civDial/main/assets/civdial.svg)
+![HandleVault civDial Hero Banner](assets/civdial.svg)
 
 [![Open Live View on GitHub Pages](https://img.shields.io/badge/Open_Live_View-GitHub_Pages-b45309?style=for-the-badge&logo=github)](https://handlevault-official.github.io/civDial/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1d4ed8?style=for-the-badge)](LICENSE)
@@ -69,7 +69,7 @@ Open [https://handlevault-official.github.io/civDial/](https://handlevault-offic
 Clone or download this repository and open `index.html` directly in your browser.
 
 ```bash
-git clone [https://github.com/handlevault-official/civDial.git](https://github.com/handlevault-official/civDial.git)
+git clone https://github.com/handlevault-official/civDial.git
 cd civDial
 
 Project Structure
@@ -95,4 +95,3 @@ Icon or manifest not showing: Hard-refresh (Ctrl+F5 or Cmd+Shift+R) and check Ap
 License & Support
 Copyright & License: © 2026 HandleVault. Released under the MIT License.
 Support: Support HandleVault tools on Ko-fi (see also .github/FUNDING.yml).
-
